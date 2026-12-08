@@ -1,18 +1,19 @@
 # Manuel Blinkert
 
-**AI Systems Architect · Founder/CTO · Mathematician**
+**Technical Founder · AI & Software Engineering Expert**
 
-I build the system around the model: architecture, backend, data, evaluation, observability, and cost control for AI products that have to hold up in production.
+I'm a mathematician, software engineer, and startup founder. I build software and AI systems, lead engineering as a founder and CTO, and teach others how these systems work.
 
-M.Sc. Mathematics (TU Berlin), 8+ years in software engineering and data science, CTO and co-founder of a stealth AI startup.
+M.Sc. Mathematics (TU Berlin), 8+ years in software engineering and data science.
 
 ## What I Work On
 
-- Architecture for AI products that outgrow the prototype
-- LLM orchestration, agent workflows, and context design
-- Python and FastAPI backends, Postgres, async workers
-- Evaluation, observability, reliability, and cost control
+- Software and AI systems architecture
+- Backend, data, and cloud infrastructure
+- LLM orchestration, agent workflows, and context engineering
+- Evaluation, observability, reliability, and performance
 - Memory, state, and knowledge infrastructure
+- AI-assisted software engineering
 
 ## Selected Public Work
 
@@ -36,15 +37,22 @@ Architecture notes and a review template on workflow orchestration, semantic obs
 
 ## Writing and Teaching
 
-I write about how modern software and AI systems work and how to make good engineering decisions about them: mechanisms, trade-offs, and what breaks in practice. Articles are on [my blog](https://manuelblinkert.com/blog?utm_source=github&utm_medium=readme&utm_campaign=profile).
+I write about how modern software and AI systems work and how to make good engineering decisions about them: mechanisms, trade-offs, and what breaks in practice.
 
 I also teach AI software engineering to people who want to turn an idea into a working product.
 
+[Read my blog](https://manuelblinkert.com/blog?utm_source=github&utm_medium=readme&utm_campaign=profile)
+
 ## Work With Me
 
-I take on selected freelance projects in AI and software architecture, focused on the DACH region and the rest of Europe. Most start with a fixed-scope reliability review of an existing AI product.
+I work with companies, founders, and individual builders across four areas:
 
-[Book a 20-minute fit call](https://cal.com/manuelblinkert/fit-call) or read more on [my website](https://manuelblinkert.com/?utm_source=github&utm_medium=readme&utm_campaign=profile).
+- **Consulting:** Architecture, technical decisions, and system reviews.
+- **Engineering:** Building and improving software and AI systems.
+- **Mentoring:** Helping developers and founders solve technical challenges.
+- **Education:** Making complex technical topics understandable.
+
+[Explore my services](https://manuelblinkert.com/services?utm_source=github&utm_medium=readme&utm_campaign=profile)
 
 ## Tech Stack
 
