@@ -31,6 +31,8 @@ An authenticated remote MCP server that lets Claude, ChatGPT, and other AI apps 
 
 The design and reasoning: [Beyond Chat History: Building an AI-Native Second Brain with Obsidian, GitHub, and MCP](https://manuelblinkert.com/blog/beyond-chat-history-ai-native-second-brain?utm_source=github&utm_medium=readme&utm_campaign=beyond-chat-history-ai-native-second-brain).
 
+Watch the 3-minute demo: [Second Brain MCP on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7491385777503928320/)
+
 ### [AI Systems Architecture Notes](https://github.com/manuelblinkert/ai-systems-architecture-notes)
 
 Architecture notes and a review template on workflow orchestration, semantic observability, and system boundaries in production AI systems.
